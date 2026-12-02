@@ -63,15 +63,33 @@ In the end, $3$ lamps are on.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:37:24.157Z  
+**Submitted:** 2026-12-02T14:37:26.938Z  
 
 ```c_cpp
+
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-	// your code goes here
+    int T;
+    cin >> T;
 
+    while (T--) {
+        long long N;
+        cin >> N;
+
+        long long q = sqrtl(N);
+        long long r = q / 2;
+
+        long long ans = 2 * r * r + r;
+
+        if (q % 2 == 1)
+            ans += N - q * q + 1;
+
+        cout << ans << endl;
+    }
+
+    return 0;
 }
 
 ```
