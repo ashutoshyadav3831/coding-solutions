@@ -5,8 +5,10 @@ int main() {
 	int a,b,c;
 	cin>>a>>b>>c;
 	if(a>=35 && b>=35 && c>=35){
-	    if(a+b+c>=120){
+	    if((a+b+c)>=120){
 	        cout<<"PASS\n";
+	    }else{
+	        cout<<"fail\n";
 	    }
 	}else{
 	    cout<<"Fail\n";
