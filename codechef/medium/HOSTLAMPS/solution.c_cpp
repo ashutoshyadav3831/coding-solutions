@@ -1,7 +1,25 @@
+
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-	// your code goes here
+    int T;
+    cin >> T;
 
+    while (T--) {
+        long long N;
+        cin >> N;
+
+        long long q = sqrtl(N);
+        long long r = q / 2;
+
+        long long ans = 2 * r * r + r;
+
+        if (q % 2 == 1)
+            ans += N - q * q + 1;
+
+        cout << ans << endl;
+    }
+
+    return 0;
 }
