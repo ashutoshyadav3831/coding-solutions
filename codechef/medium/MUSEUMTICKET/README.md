@@ -54,15 +54,37 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:36:49.754Z  
+**Submitted:** 2026-12-09T15:37:06.375Z  
 
 ```c_cpp
-#include <bits/stdc++.h>
+
+#include <iostream>
+#include <algorithm>
+#include <climits>
 using namespace std;
 
 int main() {
-	// your code goes here
+    int t;
+    cin >> t;
 
+    while (t--) {
+        int n;
+        cin >> n;
+
+        long long mini = LLONG_MAX, sum = 0;
+
+        for (int i = 0; i < n; i++) {
+            long long x;
+            cin >> x;
+
+            mini = min(mini, x);
+            sum += mini;
+        }
+
+        cout << sum << endl;
+    }
+
+    return 0;
 }
 
 ```
