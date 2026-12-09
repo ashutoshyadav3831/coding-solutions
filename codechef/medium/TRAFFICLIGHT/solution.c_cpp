@@ -1,7 +1,17 @@
-#include <bits/stdc++.h>
+
+#include <iostream>
 using namespace std;
 
 int main() {
-	// your code goes here
+    int G, R, T;
+    cin >> G >> R >> T;
 
+    int rem = T % (G + R);
+
+    if (rem < G)
+        cout << "GREEN";
+    else
+        cout << "RED";
+
+    return 0;
 }
