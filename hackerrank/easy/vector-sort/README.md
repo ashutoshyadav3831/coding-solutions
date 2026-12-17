@@ -45,7 +45,7 @@ Print the integers in the sorted order one by one in a single line followed by a
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-17T09:06:59.693Z  
+**Submitted:** 2026-12-17T09:13:03.620Z  
 
 ```cpp
 #include <cmath>
@@ -59,10 +59,9 @@ using namespace std;
 int main() {
     /* Enter your code here. Read input from STDIN. Print output to STDOUT */   
     int n;
-    if (!(cin >> n)) return 0;
+    cin >> n;
 
     vector<int> v;
-    v.reserve(n);
 
     for (int i = 0; i < n; ++i) {
         int x;
