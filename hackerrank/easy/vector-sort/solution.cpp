@@ -9,10 +9,9 @@ using namespace std;
 int main() {
     /* Enter your code here. Read input from STDIN. Print output to STDOUT */   
     int n;
-    if (!(cin >> n)) return 0;
+    cin >> n;
 
     vector<int> v;
-    v.reserve(n);
 
     for (int i = 0; i < n; ++i) {
         int x;
